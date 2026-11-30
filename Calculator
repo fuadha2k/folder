@@ -1,0 +1,16 @@
+a=float(input("Please enter a number:"))
+b=float(input("Please enter another number:"))
+operation=input("Please enter the operation you want to perform (+, -, *, /):")
+if operation=='+':
+    result=a+b
+    print("The result of addition is:",result)
+if operation=='-':
+    result=a-b
+    print("The result of subtraction is:",result)
+if operation=='*':
+    result=a*b
+    print("The result of multiplication is:",result)
+if operation=='/':
+    result=a/b
+    print("The result of division is:",result)
+print("Thank you for using the calculator. Hope you enjoyed it and enjoyed learning python. Please do share this with your friends and family. Have a nice day!")
